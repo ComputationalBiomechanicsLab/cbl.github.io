@@ -8,8 +8,8 @@ This website is built with **Jekyll** and is intended for deployment through **G
 2. Clone the repository and enter its directory:
 
    ```bash
-   git clone https://github.com/yourusername/yourusername.github.io.git
-   cd yourusername.github.io
+   git clone git@github.com:ComputationalBiomechanicsLab/cbl.github.io.git
+   cd cbl.github.io
    ```
 
 3. Install the dependencies and start the local server:
